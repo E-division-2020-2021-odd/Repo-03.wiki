@@ -14,7 +14,7 @@ with position accuracy, and collection of the papers as required.
    
 _Mode switching selection is carried out by one SPDT slide switch connected to A1 pin of the arduino_
 ![ASM using printer](https://github.com/E-division-2020-2021-odd/Repo-03/blob/main/existing%20solutions.PNG?raw=true)
-                     Fig 1.Automatic Stamping machine old printer[1]
+                     Fig 1.Automatic Stamping machine old printer[11]
 
 ## Main Components
 1. Arduino UNO x 1 pcs as a controller or to upload code in Atmega 328 chip
@@ -41,13 +41,17 @@ _Mode switching selection is carried out by one SPDT slide switch connected to A
 5. and tools
 
 ![Circuit Board for existing solution](https://github.com/E-division-2020-2021-odd/Repo-03/blob/main/Circuit%20board%20for%20existing%20solution.PNG?raw=true)
-                     Fig 2.Circuit board[2]
+                     Fig 2.Circuit board[12]
 
-https://youtu.be/SOlCg6FOdOg
+https://youtu.be/SOlCg6FOdOg[13]
 
-https://youtu.be/tJ6oQep2cJI
+https://youtu.be/tJ6oQep2cJI[14]
 
-https://youtu.be/caqT1HtjA14
+https://youtu.be/caqT1HtjA14[15]
+
+
+### References
+[11],[12],[13],[14],[15]https://www.instructables.com/Transformation-of-old-printer-to-automated-stampin/
 
 
 
