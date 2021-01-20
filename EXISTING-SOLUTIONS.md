@@ -14,4 +14,6 @@ with position accuracy, and collection of the papers as required.
    
 _Mode switching selection is carried out by one SPDT slide switch connected to A1 pin of the arduino_
 ![ASM using printer](https://github.com/E-division-2020-2021-odd/Repo-03/blob/main/existing%20solutions.PNG?raw=true)
+ 
+
 
