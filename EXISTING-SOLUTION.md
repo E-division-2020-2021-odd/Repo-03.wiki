@@ -43,11 +43,11 @@ _Mode switching selection is carried out by one SPDT slide switch connected to A
 ![Circuit Board for existing solution](https://github.com/E-division-2020-2021-odd/Repo-03/blob/main/Circuit%20board%20for%20existing%20solution.PNG?raw=true)
                      Fig 2.Circuit board[12]
 
-https://youtu.be/SOlCg6FOdOg[13]
+https://youtu.be/SOlCg6FOdOg    [13]
 
-https://youtu.be/tJ6oQep2cJI[14]
+https://youtu.be/tJ6oQep2cJI    [14]
 
-https://youtu.be/caqT1HtjA14[15]
+https://youtu.be/caqT1HtjA14    [15]
 
 
 ### References
