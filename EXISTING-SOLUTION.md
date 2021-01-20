@@ -51,7 +51,7 @@ https://youtu.be/caqT1HtjA14    [15]
 
 
 ### References
-[11],[12],[13],[14],[15]https://www.instructables.com/Transformation-of-old-printer-to-automated-stampin/
+[11],[12],[13],[14],[15].  https://www.instructables.com/Transformation-of-old-printer-to-automated-stampin/
 
 
 
