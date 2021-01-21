@@ -14,5 +14,5 @@
 |12| Aesthetic qualities of the machine| It should be attractive|
 |13|product outcomes| Final product should look attractive|
 
-
+## PROBLEM DEFINITION
 Design a automatic stamping machine which is reliable, efficient and durable. Machine should be able to stamp 1 sweet per stamp. Machine should be able to detect the product, It should be stable and portable. It should be able to detect the sweet and be able to roll on to the next sweet. The Machine should be compact and attractive. The budget to build it should not exceed rupees 4500. The shape of the print should either be square or circular. The machine should be light weight. The materials used should be hygienic and safely placed in a container. It should be able to run continuously for 3 hours.
