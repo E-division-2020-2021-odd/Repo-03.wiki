@@ -6,7 +6,7 @@ Akshay  Gundawar,[3] the idea behind the project is to create a pneumatic stampi
 
 P.R Dadigamuwa,[4] automated paper gathering and folding machine consists of paper gathering , paper feeding ,paper folding and stamping mechanisms friction feed method used to make the paper feeding mechanism in proposed time.
 
-Yusha patel,[5] It is an arduino contolled paper stamping machine that works on an arduino controller which controls feed and stamping mechanism of paper.
+Yusha. patel,[5] It is an arduino contolled paper stamping machine that works on an arduino controller which controls feed and stamping mechanism of paper.
 
 Mr. Ravipothina,[6] this works on automatic pneumatic stamping machine with help of transformer , air compressor, solenoid switches and microcontroller.
 
@@ -17,3 +17,5 @@ Ekta Tripathi,[8] a sorting and stamping machine have main task of sorting lette
 Mr. Chetan P.Sable,[9] In this design  and fabricating of paper plate making machining . it works on hydraulic cylinder.
 
 Aditya kathar,[10] In this machining process pneumatic control system is used. In this machining process pneumatic control system.
+REFERENCES;
+1.Mr.D.S.Welkar, Lalit S.Saindane,niraj S. Nerkar, harshal r.baviskar ,vishalp.sonawane 
