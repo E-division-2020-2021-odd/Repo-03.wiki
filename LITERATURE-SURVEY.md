@@ -18,7 +18,7 @@ Mr. Chetan P.Sable,[9] In this design  and fabricating of paper plate making mac
 
 Aditya kathar,[10] In this machining process pneumatic control system is used. In this machining process pneumatic control system.
 
-##REFERENCES;
+## REFERENCES:
 
 1.Mr.D.S.Welkar, Lalit S.Saindane,Niraj S.Nerkar, Harshal R. Baviskar , Vishal P.Sonawane  "AUTOMATIC STAMPING AND PAD PRINTING MACHINE", 7th International Conferance on Science, Technology and Management ISBN:978-93-86171-30-6,2005.
  
