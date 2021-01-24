@@ -10,4 +10,5 @@
 |7| Indication of completion|
 
 ## 2.2 Function Tree
+![Function tree](https://github.com/E-division-2020-2021-odd/Repo-03/blob/main/Function%20Tree.png?raw=true)
 
