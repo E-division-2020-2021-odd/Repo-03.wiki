@@ -2,7 +2,7 @@
 
 
 ## 1.1 QUESTION AND ANSWER
-|sl.no| Questions asked  |  Answers   | objective |functions  | constraints|
+|sl.no| Questions asked  |  Answers   | Objective |Functions  | Constraints|
 |-----|------------------|------------|-----------|-----------|------------|
 |1|What is the budget of the machine?| 4500 |||✔️|
 |2|What should be the size of the machine?|1.5x1.5x1.5|||✔️|
@@ -19,7 +19,7 @@
 |13|Does the machine store the sweet?|Yes||✔️|
 |14|Does machine should revert back to its original position? |Yes||✔️|
 ## 1.2 Basic survey and requirements
-|sl.no| observation from surveys| requirements|
+|Sl.no| Observation from surveys| Requirements|
 |-----|-------------------------|-------------|
 |1|Weight of machine| It should be light weight and portable|
 |2|Operation| It should be able to run continuously for 3 hours|
@@ -27,7 +27,7 @@
 |4| Materials to be used in project| Materials used to build ,must be Non toxic and user friendly|
 
 ## 1.3 Identifying Clients Objectives
-|sl.no |Objectives|
+|Sl.no |Objectives|
 |------|----------|
 |1| Machine should be portable|
 |2| Machine should be hygienic|
@@ -38,19 +38,19 @@
 Design a automatic stamping machine , which should be portable , light weighing, and hygienic stamping process and should be user friendly.
 
 ## 1.4 Identify constraints
-|sl. no| constraints|
+|Sl. no| Constraints|
 |------|------------|
 |1| Cost of the machine should be within Rs-4500|
-|2|The machine should work for 3 hours continuously.|
+|2|The machine should work for 3 hours continuously|
 |3|Dimensions 1.5x1.5x1.5|
 |4|Shape of the sweet should be circle|
 |5|Machine should stamp one sweet per stamp|
 
-## Problem definition version 1.2
+## Problem definition version 1.2:-
 Design a automatic stamping machine , which is able to do accurate and hygienic process, it should be able to stamp one sweet per stamp. The shape of the sweet should be circle. Machine should work 3 hours continuously. Budget to build machine should not exceed 4500 rupees. Machine should not exceed the volume of 1.5 cubic feets.
 
 ## 1.5 Establish Functions
-|sl. no |Functions|
+|Sl. no |Functions|
 |-------|---------|
 |1|Detect the sweet|
 |2|Hold the sweet|
