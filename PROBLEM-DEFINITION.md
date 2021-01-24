@@ -15,9 +15,9 @@
 |9|What should be the weight of the machine?| light weighing |✔️|||
 |10|How should the machine be?|It should be hygienic, attractive and safe to use|✔️||
 |11|What should be the ideal time for the machine to run?| 3 hour|||✔️|
-|12| Should the machine hold the sweet?|Yes|
-|13|Does the machine store the sweet?|Yes|
-|14|Does machine should revert back to its original position? |Yes|
+|12| Should the machine hold the sweet?|Yes||✔️|
+|13|Does the machine store the sweet?|Yes||✔️|
+|14|Does machine should revert back to its original position? |Yes||✔️|
 ## 1.2 Basic survey and requirements
 |sl.no| observation from surveys| requirements|
 |-----|-------------------------|-------------|
@@ -59,5 +59,6 @@ Design a automatic stamping machine , which is able to do accurate and hygienic 
 |5|Store the sweet|
 |6| Stamp on the sweet|
 
+
 ## Problem definition version 1.3:-
-Design a automatic stamping machine , which  should be portable ,stable and light weighing. It should do hygienic stamping process. It  should be user friendly. It should be able to stamp one sweet per stamp. The shape of the sweet should be circle. Machine should work 3 hours continuously. Budget to build machine should not exceed 4500 rupees. Machine should not exceed the volume of 1.5 cubic feets. Machine should detect the sweet, roll the next sweet automatically. After stamping it should revert back to i's original position. It should store the sweet safely and indicate the user after the stamping is completed. Materials used to build it should be non toxic.  
+**Design a automatic stamping machine , which  should be portable ,stable and light weighing. It should do hygienic stamping process. It  should be user friendly. It should be able to stamp one sweet per stamp. The shape of the sweet should be circle. Machine should work 3 hours continuously. Budget to build machine should not exceed 4500 rupees. Machine should not exceed the volume of 1.5 cubic feets. Machine should detect the sweet, roll the next sweet automatically. After stamping it should revert back to it's original position. It should store the sweet safely and indicate the user after the stamping is completed. Materials used to build it should be non toxic**.  
