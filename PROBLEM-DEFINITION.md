@@ -35,7 +35,7 @@
 |4| Machine should be safe to use|
 
 ## Problem definition version 1.1:-
-Design a automatic stamping machine , which should be portable , light weighing, and hygienic stamping process and should be user friendly.
+_Design a automatic stamping machine , which should be portable , light weighing, and hygienic stamping process and should be user friendly_.
 
 ## 1.4 Identify constraints
 |Sl. no| Constraints|
@@ -47,7 +47,7 @@ Design a automatic stamping machine , which should be portable , light weighing,
 |5|Machine should stamp one sweet per stamp|
 
 ## Problem definition version 1.2:-
-Design a automatic stamping machine , which is able to do accurate and hygienic process, it should be able to stamp one sweet per stamp. The shape of the sweet should be circle. Machine should work 3 hours continuously. Budget to build machine should not exceed 4500 rupees. Machine should not exceed the volume of 1.5 cubic feets.
+_Design a automatic stamping machine , which is able to do accurate and hygienic process, it should be able to stamp one sweet per stamp. The shape of the sweet should be circle. Machine should work 3 hours continuously. Budget to build machine should not exceed 4500 rupees. Machine should not exceed the volume of 1.5 cubic feets_.
 
 ## 1.5 Establish Functions
 |Sl. no |Functions|
