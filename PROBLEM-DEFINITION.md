@@ -1,5 +1,5 @@
-## 1.PROBLEM DEFINITION
-Design a automatic stamping machine which is reliable, efficient and durable. Machine should be able to stamp 1 sweet per stamp. Machine should be able to detect the product, It should be stable and portable. It should be able to detect the sweet and be able to roll on to the next sweet. The Machine should be compact and attractive. The budget to build it should not exceed rupees 4500. The shape of the print should either be square or circular. The machine should be light weight. The materials used should be hygienic and safely placed in a container. It should be able to run continuously for 3 hours.
+
+
 
 ## 1.1 QUESTION AND ANSWER
 |sl.no| Questions asked  |  Answers   | objective |functions  | constraints|
@@ -10,12 +10,14 @@ Design a automatic stamping machine which is reliable, efficient and durable. Ma
 |4|What are some of the products on which the machine will stamp?|sweet||✔️|
 |5|What should be the shape of the sweet? | circle shape |||✔️|
 |6|What is the number of sweets to be stamped per stamp?|1|||✔️|
-|7|Should the machine be able to detect the shape and size of the item to be stamped?|yes||✔️|
-|8|Do you want the machine to roll the next item automatically?|yes||✔️||
+|7|Should the machine be able to detect the sweet to be stamped?|yes||✔️|
+|8|Do you want the machine to roll the next sweet automatically?|yes||✔️||
 |9|What should be the weight of the machine?| light weighing |✔️|||
 |10|How should the machine be?|It should be hygienic, attractive and safe to use|✔️||
 |11|What should be the ideal time for the machine to run?| 3 hour|||✔️|
-
+|12| Should the machine hold the sweet?|Yes|
+|13|Does the machine store the sweet?|Yes|
+|14|Does machine should revert back to its original position? |Yes|
 ## 1.2 Basic survey and requirements
 |sl.no| observation from surveys| requirements|
 |-----|-------------------------|-------------|
@@ -49,4 +51,13 @@ Design a automatic stamping machine , which is able to do accurate and hygienic 
 
 ## 1.5 Establish Functions
 |sl. no |Functions|
-|1|
+|-------|---------|
+|1|Detect the sweet|
+|2|Hold the sweet|
+|3|Roll the next sweet automatically|
+|4|It should  revert back to it's original position|
+|5|Store the sweet|
+|6| Stamp on the sweet|
+
+## Problem definition version 1.3:-
+Design a automatic stamping machine , which  should be portable ,stable and light weighing. It should do hygienic stamping process. It  should be user friendly. It should be able to stamp one sweet per stamp. The shape of the sweet should be circle. Machine should work 3 hours continuously. Budget to build machine should not exceed 4500 rupees. Machine should not exceed the volume of 1.5 cubic feets. Machine should detect the sweet, roll the next sweet automatically. After stamping it should revert back to i's original position. It should store the sweet safely and indicate the user after the stamping is completed. Materials used to build it should be non toxic.  
