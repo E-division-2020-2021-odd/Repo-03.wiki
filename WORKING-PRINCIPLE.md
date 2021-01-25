@@ -1,3 +1,0 @@
-
-
-The proposed model works on a automated setup primarily based on belt driving. The machine will involve several steps of paper feeding, ink processing, stamping and rolling on to the next one. Main function of the machine involves generation of correct sequence of the above mentioned events. This can be achieved by controlling and assisting the movements of motion regulator and conveyor belt. The action of stamping will be a result of an integrated circuit mechanism including relays and electronic timers. Our model will run on electricity without any human interference.
