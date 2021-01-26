@@ -13,7 +13,7 @@
 ![Function tree](https://github.com/E-division-2020-2021-odd/Repo-03/blob/main/Function%20Tree.png?raw=true)
 
 ## 2.3 Functional clustering
-![Clustering of funtions](https://github.com/E-division-2020-2021-odd/Repo-03/blob/main/Clustering%20captured.PNG?raw=true)
+
 
 ## 2.4 Sub systems Identified
 1. Stamping Unit
