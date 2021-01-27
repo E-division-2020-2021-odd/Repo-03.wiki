@@ -31,7 +31,7 @@ with position accuracy, and collection of the papers as required.
    
 _Mode switching selection is carried out by one SPDT slide switch connected to A1 pin of the arduino_
 ![ASM using printer](https://github.com/E-division-2020-2021-odd/Repo-03/blob/main/existing%20solutions.PNG?raw=true)
-                     Fig 1.Automatic Stamping machine old printer[11]
+                     Fig 3.Automatic Stamping machine old printer[11]
 
 ## Main components to be used:
 |Sl no.|Name of the component|
@@ -64,7 +64,7 @@ _Mode switching selection is carried out by one SPDT slide switch connected to A
 
 
 ![Circuit Board for existing solution](https://github.com/E-division-2020-2021-odd/Repo-03/blob/main/Circuit%20board%20for%20existing%20solution.PNG?raw=true)
-                     Fig 2.Circuit board[11]
+                     Fig 4.Circuit board[11]
 
 https://youtu.be/SOlCg6FOdOg    [11]
 
@@ -73,51 +73,10 @@ https://youtu.be/tJ6oQep2cJI    [11]
 https://youtu.be/caqT1HtjA14    [11]
 
 ## LITERATURE SURVEY
- D.S Welkar[1], Automatic and pad printing machine is presented and analysed. In this stamping machine  working on principle of Microcontroller.
+###  2.1 Automatic Punching Machine: A low cost approach;( 2014) Arun S,Sree Rajendra and Vijayavithal Bongale
+The proposed work describes the design and fabrication of prototype of automatic punching machine controlled by PLC and shedding light on the working principle and the hardware structure of the system. Punching or pressing process is one of the most important and necessary processing step in sheet metal industry. By automating this process one can have a greater control over the process Programmable Logic Controllers are used for the control of the system. This system can replace existing manual feed and operated punching and pressing machines. By interfacing PLC controls with the conventional machines, it is possible to achieve good results in the form of reduced manufacturing lead time, reduced cost and increased safety of the worker.
 
-S.M. Pimpalgoankar[2], Automatic stamping machine for post card to overcome the usage of manual repetitive stamping work. It works on utilizing electric energy to mechancal energy by Rack and pinion mechanism for post card.
-
-Akshay  Gundawar,[3] the idea behind the project is to create a pneumatic stamping machine at very low cost.
-
-P.R Dadigamuwa,[4] automated paper gathering and folding machine consists of paper gathering , paper feeding ,paper folding and stamping mechanisms friction feed method used to make the paper feeding mechanism in proposed time.
-
-Yusha. patel,[5] It is an arduino contolled paper stamping machine that works on an arduino controller which controls feed and stamping mechanism of paper.
-
-Mr. Ravipothina,[6] this works on automatic pneumatic stamping machine with help of transformer , air compressor, solenoid switches and microcontroller.
-
-Mohd jazrin bin shamsul bahrin,[7]  Programmable logic control  application for stamping operation. This machine is done by integrating Programmable logic control(PLC) with pneumatic driven stamping machine.
-
-Ekta Tripathi,[8] a sorting and stamping machine have main task of sorting letters according to pin codes. This method highly efficient in sorting printed letters occupies very little space and is one time investment that provides invaluable future returns.
-
-Mr. Chetan P.Sable,[9] In this design  and fabricating of paper plate making machining . it works on hydraulic cylinder.
-
-Aditya kathar,[10] In this machining process pneumatic control system is used. In this machining process pneumatic control system.
-
-
-
-
-
-## REFERENCES:
-
-1.Mr.D.S.Welkar, Lalit S.Saindane,Niraj S.Nerkar, Harshal R. Baviskar , Vishal P.Sonawane  "AUTOMATIC STAMPING AND PAD PRINTING MACHINE", 7th International Conferance on Science, Technology and Management ISBN:978-93-86171-30-6,2005.
- 
-2.Mr S.M. Pimpalgoankar, Mr.S.V.Kale, Mr.S.G. Ghugal, Mrs.S.v.Borkar, "Automatic stamping machine for post card to over come the usage of manual repetitive stamping work", International journal for research in emerging Science and Technology , Special issue ,2007
-
-3.Akshay Gundawar1, Yogesh Shahane2,Aditya Kathar3, Prof. S.A.shimple4, "Pneumatic stamping machine", Vol-3 Issue -3, IJARIIE-ISSN9(O)-2395-4396,2009,
-
-4.Thivanka Kasun Gunawardena, P R Dadigamuwa and B G D A Madhusanka, Low Cost Automated Machine for Paper Gathering and FOLDING ", European Journal of Advances in Engineering and Technology, Vol2(2): 40-43,2009.
-
-5.Yusha Patel,Prajakta Atale, Maitri Shah , R.S Deshmukh,"Arduino controlled  automatic  paper stamping machine." International Journal of scientific and Engineering research, volume 8, issue 2, ISSN 2229-5518 2009
-
-6.Mr. Ravipothina,B.Raju, G. Upendra Kumar , " Automatic pneumatic stamping machine" , International Journal of and Magazine of Engineering , Technology  Manegement and Research , 2008
-
-7.Mohd Jazrin Bin Shamsul, Programmable logic control application for stamping operation", University Teknikal Maleshiya Melaka, 2008.
-
-8.Ekta Tripati, Pwan Chaudhary, "Material sorting and stamping machine", international journal of current trends in engineering and research, e-ISSN 2455-1392 Volume 3 Issue 5, 163 -  169 Scientific Journal Impact Factor;3.468, may 2011
-
-9.Mr. Chetan P.Sable, Prof.P.D Kamble,Mr.Dhiraj D.Dube, "Design and Fabrication of paper plate making machining"IJRAME,VOL-1,issue-8;2321-3051,2017
-
-10.Aditya Kathar, Prof S.A Shimple ,"Design and Fabrication of Pneumaic stamping machine , vol-3,issue-3, IJARIIE-ISSN-2395-4396,2017.
-
-[11].  https://www.instructables.com/Transformation-of-old-printer-to-automated-stampin/
-[1B]https://www.florineleatherandstyle.com/2017/05/02/kingsley-machine/
+### 2.2 Kinematic Design & Development of Automatic Paper Stamping Machine by using CAM & FOLLOWER Mechanism(2015-16);Raj Kumar Sharma, Rakesh Patwal, Rakesh Kumar Yadav, Vijay pratap
+This project is basically an automation based control system. The project is done by integrating cam and follower driven stamping machine. This machine will run on several steps of process that is paper feeding, and stamping. The purpose of this project is to generate the correct sequence of events for a
+stamping machine by designing the cam and follower and by controlling the motions of cam, conveyor and printer which is used for paper feeding with the help of some circuit mechanisms such as relays, electronic timers etc. The cost of stamping paper by the machine is very less as compare to the man.
+Time taken by the machine to stamp is more as compare to man. Our machine can stamp only A4 sheet (It depend upon printer) but man can stamp any size of paper. Machine can work for long hours without break but man needs break. Speed of machine to stamp is constant but the speed of man is decrease with time. Our machine required electricity to operate while man doesn’t. Our machine can stamp only at specified position but man is flexible, so it can Stamp any position.
