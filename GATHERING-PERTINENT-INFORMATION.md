@@ -14,9 +14,3 @@ Stamping is process for reproducing text or images using a master form or templa
 
 [1A] https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.scrapbook.com%2Farticles%2Fthe-history-of-stamping&psig=AOvVaw1vj_0XHFX40aeTE7IZUOGB&ust=1611572829464000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCIC8jea2tO4CFQAAAAAdAAAAABAD
 [1B]https://www.florineleatherandstyle.com/2017/05/02/kingsley-machine/
-***
-
-***
-> 
-***
-_**> ````**_
