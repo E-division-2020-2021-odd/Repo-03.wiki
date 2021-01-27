@@ -19,15 +19,8 @@
 |13|Does the machine store the sweet?|Yes||✔️|
 |14|Does machine should revert back to its original position? |Yes||✔️|
 |15|Does machine should indicate after completion |Yes||✔️|
-## 1.2 Basic survey and requirements
-|Sl.no| Observation from surveys| Requirements|
-|-----|-------------------------|-------------|
-|1|Weight of machine| It should be light weight and portable|
-|2|Operation| It should be able to run continuously for 3 hours|
-|3|Cost| Machine should be built with minimum budget|
-|4| Materials to be used in project| Materials used to build ,must be Non toxic and user friendly|
 
-## 1.3 Identifying Clients Objectives
+## 1.2 Identifying Clients Objectives
 |Sl.no |Objectives|
 |------|----------|
 |1| Machine should be portable|
@@ -38,7 +31,7 @@
 ## Problem definition version 1.1:-
 _Design a automatic stamping machine , which should be portable , light weighing, and hygienic stamping process and should be user friendly_.
 
-## 1.4 Identify constraints
+## 1.3 Identify constraints
 |Sl. no| Constraints|
 |------|------------|
 |1| Cost of the machine should be within Rs-4500|
