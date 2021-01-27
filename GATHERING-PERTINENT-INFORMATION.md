@@ -1,16 +1,22 @@
 # INTRODUCTION
 ![Ancient stamping machine](https://github.com/E-division-2020-2021-odd/Repo-03/blob/main/Ancient%20stamping%20machine%201.jpg?raw=true)
 
-``fig.1 Ancient Stamping machine
+fig.1 Ancient Stamping machine
 
 ![PASM](https://github.com/E-division-2020-2021-odd/Repo-03/blob/main/Ancient%20stamping%20machine%202.jpg?raw=true)
 
-``fig.2 Semi automatic stamping machine
+fig.2 Semi automatic stamping machine
 
 Stamping is process for reproducing text or images using a master form or templates. The process of stamping was manual.  Automatic stamping machine is one of the possible ways to reduce human effort .In day to day life, stamping is usually used in post offices, schools ,colleges etc. For a usual stamping to be ,it takes a lot of time and human efforts. Moreover, if the work that has to be done is more then it takes much time and patience to finish the job. So we are going to design an automatic stamping machine  in minimum cost and profitable output. Also the machine is simple, easy to maintain and operate. By using automating stamping machine it is easy to print the logo , name ,sticker on blank paper, metal and leather. There are many reasons for automating the process. The reason may be to reduce manufacturing lead time, to increase labour productivity or to to improve the work safety.
 
-# Automatic stamping machine using old printer
-## Introduction
+
+
+
+
+
+#  EXISTING SOLUTION
+## Automatic stamping machine using old printer
+### Introduction
  Automatic stamping machine is one of the useful machine in many kind of organization like university, government office, post office, banks etc. currently in many organization man or women appointed for stamping job, so our stamping machine does the same work as man or women appointed for such
 stamping machine. this prototyped machine automatically does the operation like detection of paper, rolling of next paper, auto filling of ink
 etc. To overcome this all drawbacks on conventional stamping process this mechanical system which can work over infinite time with
@@ -66,7 +72,7 @@ https://youtu.be/tJ6oQep2cJI    [11]
 
 https://youtu.be/caqT1HtjA14    [11]
 
-
+## LITERATURE SURVEY
  D.S Welkar[1], Automatic and pad printing machine is presented and analysed. In this stamping machine  working on principle of Microcontroller.
 
 S.M. Pimpalgoankar[2], Automatic stamping machine for post card to overcome the usage of manual repetitive stamping work. It works on utilizing electric energy to mechancal energy by Rack and pinion mechanism for post card.
@@ -86,6 +92,10 @@ Ekta Tripathi,[8] a sorting and stamping machine have main task of sorting lette
 Mr. Chetan P.Sable,[9] In this design  and fabricating of paper plate making machining . it works on hydraulic cylinder.
 
 Aditya kathar,[10] In this machining process pneumatic control system is used. In this machining process pneumatic control system.
+
+
+
+
 
 ## REFERENCES:
 
@@ -109,14 +119,5 @@ Aditya kathar,[10] In this machining process pneumatic control system is used. I
 
 10.Aditya Kathar, Prof S.A Shimple ,"Design and Fabrication of Pneumaic stamping machine , vol-3,issue-3, IJARIIE-ISSN-2395-4396,2017.
 
-
-
-
-
-
-**REFERENCES**
 [11].  https://www.instructables.com/Transformation-of-old-printer-to-automated-stampin/
-
-
-[1A] https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.scrapbook.com%2Farticles%2Fthe-history-of-stamping&psig=AOvVaw1vj_0XHFX40aeTE7IZUOGB&ust=1611572829464000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCIC8jea2tO4CFQAAAAAdAAAAABAD
 [1B]https://www.florineleatherandstyle.com/2017/05/02/kingsley-machine/
