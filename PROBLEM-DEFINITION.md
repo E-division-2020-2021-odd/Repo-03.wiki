@@ -1,21 +1,21 @@
 ## 1.1 QUESTION AND ANSWER
 |sl.no| Questions asked  |  Answers   | Objective |Functions  | Constraints|
 |-----|------------------|------------|-----------|-----------|------------|
-|1|What is the budget of the machine?| 4500 |||âœ”ï¸|
-|2|What should be the size of the machine?|1.5x1.5x1.5|||âœ”ï¸|
-|3|Should the machine be portable?|yes|âœ”ï¸|
-|4|What are some of the products on which the machine will stamp?|sweet||âœ”ï¸|
-|5|What should be the shape of the sweet? | circle shape |||âœ”ï¸|
-|6|What is the number of sweets to be stamped per stamp?|1|||âœ”ï¸|
-|7|Should the machine be able to detect the sweet to be stamped?|yes||âœ”ï¸|
-|8|Do you want the machine to roll the next sweet automatically?|yes||âœ”ï¸||
-|9|What should be the weight of the machine?| light weighing |âœ”ï¸|||
-|10|How should the machine be?|It should be hygienic, attractive and safe to use|âœ”ï¸||
-|11|What should be the ideal time for the machine to run?| 3 hour|||âœ”ï¸|
-|12| Should the machine hold the sweet?|Yes||âœ”ï¸|
-|13|Does the machine store the sweet?|Yes||âœ”ï¸|
-|14|Does machine should revert back to its original position? |Yes||âœ”ï¸|
-|15|Does machine should indicate after completion |Yes||âœ”ï¸|
+|1|What is the budget of the machine?| 4500 |||✔|
+|2|What should be the size of the machine?|1.5x1.5x1.5|||✔|
+|3|Should the machine be portable?|yes|✔|
+|4|What are some of the products on which the machine will stamp?|sweet||✔|
+|5|What should be the shape of the sweet? | circle shape |||✔|
+|6|What is the number of sweets to be stamped per stamp?|1|||✔|
+|7|Should the machine be able to detect the sweet to be stamped?|yes||✔|
+|8|Do you want the machine to roll the next sweet automatically?|yes||✔||
+|9|What should be the weight of the machine?| light weighing |✔|||
+|10|How should the machine be?|It should be hygienic, attractive and safe to use|✔||
+|11|What should be the ideal time for the machine to run?| 3 hour|||✔|
+|12| Should the machine hold the sweet?|Yes||✔|
+|13|Does the machine store the sweet?|Yes||✔|
+|14|Does machine should revert back to its original position? |Yes||✔|
+|15|Does machine should indicate after completion |Yes||✔|
 
 ## 1.2 Identifying Clients Objectives
 |Sl.no |Objectives|
