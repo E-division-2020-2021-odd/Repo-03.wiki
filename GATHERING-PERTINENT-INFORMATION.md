@@ -78,10 +78,18 @@ The proposed work describes the design and fabrication of prototype of automatic
 
 
    ![PLC](https://github.com/E-division-2020-2021-odd/Repo-03/blob/main/PLC.jpg?raw=true)
+     fig 5.PLC Controller[12]
 
-### 2.2 Kinematic Design & Development of Automatic Paper Stamping Machine by using CAM & FOLLOWER Mechanism(2015-16);Raj Kumar Sharma, Rakesh Patwal, Rakesh Kumar Yadav, Vijay pratap
+### 2.2 Kinematic Design & Development of Automatic Paper Stamping Machine by using CAM & FOLLOWER Mechanism(2015-16);Raj Kumar Sharma, Rakesh Patwal, Rakesh Kumar Yadav, Vijay Pratap
 This project is basically an automation based control system. The project is done by integrating cam and follower driven stamping machine. This machine will run on several steps of process that is paper feeding, and stamping. The purpose of this project is to generate the correct sequence of events for a
 stamping machine by designing the cam and follower and by controlling the motions of cam, conveyor and printer which is used for paper feeding with the help of some circuit mechanisms such as relays, electronic timers etc. The cost of stamping paper by the machine is very less as compare to the man.
 Time taken by the machine to stamp is more as compare to man. Our machine can stamp only A4 sheet (It depend upon printer) but man can stamp any size of paper. Machine can work for long hours without break but man needs break. Speed of machine to stamp is constant but the speed of man is decrease with time. Our machine required electricity to operate while man doesn’t. Our machine can stamp only at specified position but man is flexible, so it can Stamp any position.
+
+
+![C & F](https://github.com/E-division-2020-2021-odd/Repo-03/blob/main/CAM%20&%20Follower.PNG?raw=true)
+     fig 6.CAM & FOLLOWER Mechanism[13]
+
+###  References:
+
 
 
