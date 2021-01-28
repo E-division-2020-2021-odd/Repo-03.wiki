@@ -76,7 +76,12 @@ https://youtu.be/caqT1HtjA14    [11]
 ###  2.1 Automatic Punching Machine: A low cost approach;( 2014) Arun S,Sree Rajendra and Vijayavithal Bongale
 The proposed work describes the design and fabrication of prototype of automatic punching machine controlled by PLC and shedding light on the working principle and the hardware structure of the system. Punching or pressing process is one of the most important and necessary processing step in sheet metal industry. By automating this process one can have a greater control over the process Programmable Logic Controllers are used for the control of the system. This system can replace existing manual feed and operated punching and pressing machines. By interfacing PLC controls with the conventional machines, it is possible to achieve good results in the form of reduced manufacturing lead time, reduced cost and increased safety of the worker.
 
+
+   ![PLC](https://github.com/E-division-2020-2021-odd/Repo-03/blob/main/PLC.jpg?raw=true)
+
 ### 2.2 Kinematic Design & Development of Automatic Paper Stamping Machine by using CAM & FOLLOWER Mechanism(2015-16);Raj Kumar Sharma, Rakesh Patwal, Rakesh Kumar Yadav, Vijay pratap
 This project is basically an automation based control system. The project is done by integrating cam and follower driven stamping machine. This machine will run on several steps of process that is paper feeding, and stamping. The purpose of this project is to generate the correct sequence of events for a
 stamping machine by designing the cam and follower and by controlling the motions of cam, conveyor and printer which is used for paper feeding with the help of some circuit mechanisms such as relays, electronic timers etc. The cost of stamping paper by the machine is very less as compare to the man.
 Time taken by the machine to stamp is more as compare to man. Our machine can stamp only A4 sheet (It depend upon printer) but man can stamp any size of paper. Machine can work for long hours without break but man needs break. Speed of machine to stamp is constant but the speed of man is decrease with time. Our machine required electricity to operate while man doesn’t. Our machine can stamp only at specified position but man is flexible, so it can Stamp any position.
+
+
