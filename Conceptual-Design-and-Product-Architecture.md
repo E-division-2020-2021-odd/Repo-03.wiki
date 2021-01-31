@@ -12,6 +12,20 @@ fig.2 Semi automatic stamping machine
 
 Stamping is process for reproducing text or images using a master form or templates. The process of stamping was manual.  Automatic stamping machine is one of the possible ways to reduce human effort .In day to day life, stamping is usually used in post offices, schools ,colleges etc. For a usual stamping to be ,it takes a lot of time and human efforts. Moreover, if the work that has to be done is more then it takes much time and patience to finish the job. So we are going to design an automatic stamping machine  in minimum cost and profitable output. Also the machine is simple, easy to maintain and operate. By using automating stamping machine it is easy to print the logo , name ,sticker on blank paper, metal and leather. There are many reasons for automating the process. The reason may be to reduce manufacturing lead time, to increase labour productivity or to to improve the work safety.
 
+#  EXISTING SOLUTION
+## Automatic stamping machine using old printer
+### Introduction
+ Automatic stamping machine is one of the useful machine in many kind of organization like university, government office, post office, banks etc. currently in many organization man or women appointed for stamping job, so our stamping machine does the same work as man or women appointed for such
+stamping machine. this prototyped machine automatically does the operation like detection of paper, rolling of next paper, auto filling of ink
+etc. To overcome this all drawbacks on conventional stamping process this mechanical system which can work over infinite time with
+good accuracy, clarity and save the wastage of time is been proposed. This system will work more efficiently as the human nature which feels the
+laziness will not be seen in the proposed system. The proposed system also will take care of selection of single paper of each time, stamping it
+with position accuracy, and collection of the papers as required.
+
+### Modes of working
+
+
+
 
 ## 2.1 Establishing Functions
 |Sl no. |Functions|
